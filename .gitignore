@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+profiles/
+*.pdf
+generate_api_pdf.py
+diagnose_input.py
+output.txt
